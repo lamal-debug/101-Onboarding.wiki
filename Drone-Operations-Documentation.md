@@ -1,8 +1,7 @@
- 🚁 Drone Operations Documentation
+ # 🚁 Drone Operations Documentation
 
 ## 📌 Overview
-This Wiki provides structured guidelines and technical procedures for safe and efficient drone operations within project activities.
-
+This Wiki documents my learning progress and practical work in drone operations, including flight planning, safety procedures, and mission documentation.
 ---
 
 ## 🧭 Mission Workflow
