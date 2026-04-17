@@ -1,32 +1,79 @@
-# Drone Operations Documentation
+ 🚁 Drone Operations Documentation
 
-## Overview
-This document provides guidelines and operational procedures for drone usage within project activities.
+## 📌 Overview
+This Wiki provides structured guidelines and technical procedures for safe and efficient drone operations within project activities.
 
-## Flight Planning
+---
+
+## 🧭 Mission Workflow
+
+| Phase | Description |
+|------------------|------------|
+| Planning | Define mission objectives, route, and requirements |
+| Pre-Flight | Perform safety checks and system validation |
+| Execution | Conduct flight operations and monitoring |
+| Post-Flight | Review data and document results |
+
+---
+
+## ✈️ Flight Planning
 - Define mission objectives
-- Plan flight route and waypoints
+- Plan GPS route and waypoints
 - Check weather conditions
-- Ensure battery readiness
+- Verify battery and payload capacity
 
-## Safety Procedures
-- Perform pre-flight checklist
-- Maintain visual line of sight
-- Avoid restricted areas
-- Monitor battery and signal strength
+---
 
-## Compliance (Gambia)
-- Follow GCAA regulations
-- Avoid airport zones and sensitive locations
-- Ensure proper authorization before flights
+## 🛡️ Safety Procedures
+- Perform full pre-flight checklist
+- Maintain visual line of sight (VLOS)
+- Avoid restricted and high-risk areas
+- Monitor signal strength and battery levels
 
-## Mission Execution
-- Launch and monitor drone
-- Track flight path
+---
+
+## 📍 Compliance (The Gambia)
+- Follow GCAA drone regulations
+- Avoid airport zones and government areas
+- Ensure proper authorization before operations
+
+---
+
+## ⚙️ Technical Checklist
+
+| Item | Status |
+|-------------------|--------|
+| Battery Level | ✅ Checked |
+| GPS Signal | ✅ Strong |
+| Weather Condition | ✅ Clear |
+| Camera System | ✅ Operational |
+
+---
+
+## 🚀 Mission Execution
+- Launch drone safely
+- Monitor flight path in real-time
 - Capture required data
-- Perform safe landing
+- Execute controlled landing
 
-## Post-Flight
-- Review collected data
+---
+
+## 📊 Post-Flight Procedures
 - Inspect drone condition
-- Document mission results
+- Review captured data
+- Log mission report
+- Identify issues and improvements
+
+---
+
+## 🔄 Continuous Improvement
+- Update documentation regularly
+- Improve workflow efficiency
+- Enhance safety standards
+- Integrate new operational strategies
+
+---
+
+## 📁 Project Documentation
+All updates and reports are tracked in the GitHub Project Board under:
+**ICC Work Reports
